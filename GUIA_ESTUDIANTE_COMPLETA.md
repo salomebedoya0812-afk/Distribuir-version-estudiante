@@ -393,3 +393,10 @@ Aprendí que un script permite automatizar tareas repetitivas como calcular tota
 # 13. Pregunta final para reflexionar
 
 Si tuvieras que aplicar este sistema en otro contexto, por ejemplo una tienda, una biblioteca o una institución educativa, ¿qué datos registrarías y qué reporte automático generarías?
+
+Si tuviera que aplicar este sistema en una institución educativa, registraría datos como asistencia de estudiantes, notas, materias, cantidad de tareas entregadas y observaciones de comportamiento. Con esta información se podrían generar reportes automáticos sobre el rendimiento académico, porcentaje de asistencia y estudiantes con bajo desempeño.
+
+También sería útil crear un dashboard visual donde los docentes y coordinadores puedan observar rápidamente promedios, alertas académicas y estadísticas por grupo. Además, el sistema podría generar respaldos automáticos de la información para evitar pérdida de datos importantes.
+
+Este tipo de automatización ayudaría a ahorrar tiempo, organizar mejor la información y facilitar la toma de decisiones dentro de la institución educativa.
+
